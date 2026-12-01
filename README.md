@@ -1,6 +1,6 @@
 # krakend-gologging
 
-An improved logger for the KrakenD framework
+Logger for KrakenD and the [Lura Project](https://luraproject.org/). See the [logging documentation](https://www.krakend.io/docs/logging/).
 
 ## How to use it
 
